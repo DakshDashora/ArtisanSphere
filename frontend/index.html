@@ -1,27 +1,14 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Redirecting to ArtisanSphere...</title>
-    <meta http-equiv="refresh" content="0; url=https://artisansphere.vercel.app/" />
-    
-    <script>
-      const newDomain = "https://artisansphere.vercel.app";
-      const currentPath = window.location.pathname;
-      const currentSearch = window.location.search;
-      
-      // Instantly teleport them to the exact same page on Vercel
-      window.location.replace(newDomain + currentPath + currentSearch);
-    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ArtisanSphere</title>
   </head>
-  <body style="background-color: #f4f4f5; display: flex; justify-content: center; align-items: center; height: 100vh; font-family: sans-serif; color: #52525b;">
-    <div style="text-align: center; background: white; padding: 40px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
-      <h2>We have a new home! ✨</h2>
-      <p>Redirecting you automatically...</p>
-      <a href="https://artisansphere.vercel.app/" style="color: #3b82f6; text-decoration: none; font-weight: bold; margin-top: 20px; display: inline-block;">
-        Click here if you aren't redirected
-      </a>
-    </div>
+
+  <body>
+    <div id="root"></div>
+
+    <script type="module" src="/client/App.jsx"></script>
   </body>
 </html>

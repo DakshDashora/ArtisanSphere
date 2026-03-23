@@ -23,13 +23,6 @@
       "**/.*",
       "**/node_modules/**"
     ],
-    "redirects": [
-      {
-        "source": "/:path*",
-        "destination": "https://artisansphere.vercel.app/:path",
-        "type": 301
-      }
-    ],
     "rewrites": [
       {
         "source": "**",
